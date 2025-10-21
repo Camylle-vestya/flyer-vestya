@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vestya - Moda sem Gênero</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #f9f5ef;
+      color: #000;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #f9f5ef;
+      text-align: center;
+      padding: 40px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      color: #000;
+      margin: 0;
+    }
+
+    section {
+      padding: 30px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 24px;
+      background-color: #000;
+      color: #f9f5ef;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .button:hover {
+      background-color: #333;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li::before {
+      content: "✅ ";
+    }
+
+    footer {
+      background-color: #000;
+      color: #f9f5ef;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+
+    .social a {
+      margin: 0 10px;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section-title {
+      font-size: 1.6em;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Logo Vestya</h1>
+  </header>
+
+  <section class="center">
+    <h2>🖤 Bem-vindo(a) à Vestya</h2>
+    <p>Moda sem gênero, com tecnologia e propósito.<br>
+    Aqui, você experimenta suas roupas antes mesmo de comprar — tudo com o poder da Inteligência Artificial.</p>
+    <a href="#" class="button">🪄 Conheça nosso provador virtual</a>
+  </section>
+
+  <section>
+    <h2 class="section-title">Quem somos</h2>
+    <p>A Vestya nasceu da união entre moda, tecnologia e liberdade de expressão.</p>
+    <p>Nosso objetivo é simplificar a experiência de compra e mostrar que estilo não tem gênero — tem atitude.</p>
+    <p>Com nosso provador AI, você pode visualizar cada peça no seu corpo, direto da tela do celular, com total precisão e conforto.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">✨ Por que escolher a Vestya?</h2>
+    <ul>
+      <li>Provador virtual com IA exclusiva</li>
+      <li>Moda unissex e inclusiva</li>
+      <li>Peças versáteis, modernas e sustentáveis</li>
+      <li>Compra online rápida e segura</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="section-title">🔍 Navegue pela experiência Vestya</h2>
+    <p>👕 Roupas<br>🧥 Acessórios<br>🪞 Provador Virtual</p>
+    <a href="#" class="button">🛍️ Acessar loja online</a>
+  </section>
+
+  <section class="center">
+    <h2>📲 Siga a Vestya</h2>
+    <p class="social">
+      <a href="#">Instagram</a> |
+      <a href="#">TikTok</a> |
+      <a href="#">WhatsApp</a>
+    </p>
+    <p>📧 contato@vestya.com</p>
+  </section>
+
+  <footer>
+    © 2025 Vestya — Moda sem gênero, com tecnologia e propósito.
+  </footer>
+
+</body>
+</html>
